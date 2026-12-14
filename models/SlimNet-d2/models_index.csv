@@ -1,0 +1,13 @@
+file,train_seed,adapt_seed,n_frames,val_loss,best_step,test_nmse_db
+slim_trainseed0_zeroshot.pt,0,,0,,0,-23.530920362235406
+slim_trainseed1_zeroshot.pt,1,,0,,0,-23.010654578030785
+slim_trainseed2_zeroshot.pt,2,,0,,0,-24.010502578338798
+slim_trainseed0_full_n050_adaptseed0.pt,0,0,50,0.6636633276939392,1000,-27.043510528636958
+slim_trainseed0_full_n050_adaptseed1.pt,0,1,50,0.6613958477973938,1000,-27.06443359779518
+slim_trainseed0_full_n050_adaptseed2.pt,0,2,50,0.6681362986564636,975,-27.01946164921631
+slim_trainseed1_full_n050_adaptseed0.pt,1,0,50,0.7391688823699951,950,-26.548536636110928
+slim_trainseed1_full_n050_adaptseed1.pt,1,1,50,0.7315093278884888,1000,-26.600580913547308
+slim_trainseed1_full_n050_adaptseed2.pt,1,2,50,0.7319283485412598,1000,-26.600497437251107
+slim_trainseed2_full_n050_adaptseed0.pt,2,0,50,0.64276522397995,950,-27.284387065041415
+slim_trainseed2_full_n050_adaptseed1.pt,2,1,50,0.6384525895118713,1000,-27.315277699882202
+slim_trainseed2_full_n050_adaptseed2.pt,2,2,50,0.6401911377906799,975,-27.300751967450985

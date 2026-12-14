@@ -1,0 +1,7 @@
+numpy
+h5py
+onnx
+onnxruntime
+torch
+psutil
+threadpoolctl
